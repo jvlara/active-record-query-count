@@ -12,6 +12,8 @@ This gem offers three key features:
 
 ## Installation
 
+This gem requires Ruby 3.3 or later.
+
 Add this line to your application's Gemfile:
 
 ```ruby
