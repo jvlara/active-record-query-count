@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    active-record-query-count (0.1.11)
+    active-record-query-count (0.2.0)
       activesupport (>= 5.0, < 9.0)
       colorize (>= 1.1, < 2)
       launchy (>= 3.0, < 4)

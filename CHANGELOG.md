@@ -1,5 +1,10 @@
 ## Changelog
 
+## [0.2.0] - 2026-12-07
+
+- Require Ruby 3.3 or later and support Ruby 4.0.
+- Require Nokogiri 1.19.5 or later for security fixes.
+
 ## [0.1.9] - 2025-02-23
 
 - Added cached query tracking to HTML and console output
