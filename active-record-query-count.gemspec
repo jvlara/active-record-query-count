@@ -10,7 +10,7 @@ Gem::Specification.new do |spec|
 
   spec.summary = 'Display an overview of the quantity of queries being made and their origins in a block of code in Rails applications.'
   spec.license = 'MIT'
-  spec.required_ruby_version = ['>= 3.0', '< 4.0']
+  spec.required_ruby_version = '>= 3.3'
   spec.homepage = 'https://github.com/jvlara/active-record-query-count'
 
   # Specify which files should be added to the gem when it is released.
@@ -28,7 +28,7 @@ Gem::Specification.new do |spec|
   spec.add_runtime_dependency 'activesupport', '>= 5.0', '< 9.0'
   spec.add_runtime_dependency 'colorize', '>= 1.1', '< 2'
   spec.add_runtime_dependency 'launchy', '>= 3.0', '< 4'
-  spec.add_runtime_dependency 'nokogiri', '>= 1.16.5', '< 2'
+  spec.add_runtime_dependency 'nokogiri', '>= 1.19.5', '< 2'
 
   spec.add_development_dependency 'activerecord', '>= 5.0', '< 9.0'
   spec.add_development_dependency 'minitest'
@@ -36,8 +36,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'pry-byebug'
   spec.add_development_dependency 'rake'
   spec.add_development_dependency 'rubocop'
-  spec.add_development_dependency 'ruby-lsp'
   spec.add_development_dependency 'shoulda-context', '~> 3.0.0.rc1'
-  spec.add_development_dependency 'shoulda-matchers', '~> 6.0'
-  spec.add_development_dependency 'sqlite3', '~> 1.4'
+  spec.add_development_dependency 'shoulda-matchers', '~> 8.0'
+  spec.add_development_dependency 'sqlite3', '~> 2.0'
 end
